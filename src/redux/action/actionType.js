@@ -1,0 +1,15 @@
+export const ActionType = {
+    FETCH_MOVIE : 'FETCH_MOVIE',
+    SELECT_MOVIE : 'SELECT_MOVIE',
+    REMOVE_SELECTED_MOVIE : 'REMOVE_SELECTED_MOVIE'
+}
+
+
+
+
+
+// export const actionType ={
+//     FETCH_MOVIE : 'FETCH_MOVIE' ,
+//     SELECTED_MOVIE : 'SELECTED_MOVIE' ,
+//     REMOVE_SELECTED_MOVIE : 'REMOVE_SELECTED_MOVIE' 
+// }
