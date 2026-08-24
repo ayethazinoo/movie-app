@@ -25,7 +25,7 @@ const Header = () => {
       <Navbar fluid rounded>
         <Link to="/">
           <span className="self-center whitespace-nowrap text-xl font-semibold dark:text-white">
-            Code-Lab Movie Channel
+            The Movie Channel
           </span>
         </Link>
         <div className="flex md:order-2">
